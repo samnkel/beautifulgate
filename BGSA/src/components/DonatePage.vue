@@ -2,16 +2,12 @@ s
 <template>
   <div class="donate-page">
     <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-content">
-        <h1>Support Our Mission</h1>
-        <p>Your generosity helps us empower communities and change lives</p>
-      </div>
-    </section>
 
     <!-- Donation Options -->
     <section class="donation-options">
-      <h2>Make a Difference Today</h2>
+      <h2 class="text-4xl font-bold text-teal-900 mb-6">
+        Make a Defference Today
+      </h2>
       <div class="options-grid">
         <div class="option-card" v-for="option in donationOptions" :key="option.amount">
           <div class="amount">{{ option.amount }}</div>
